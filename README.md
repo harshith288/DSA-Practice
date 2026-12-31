@@ -3,7 +3,7 @@
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 1 | 1 | 0 | 2 |
+| 1 | 2 | 0 | 3 |
 <!-- stats:end -->
 
 ## Problems
@@ -11,6 +11,7 @@
 <!-- problems:start -->
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
+| 0523 | [Continuous Subarray Sum](https://leetcode.com/problems/continuous-subarray-sum/) | Medium | Array, Hash Table, Math, Prefix Sum, Pigeonhole Principle | [Java](Array/0523-continuous-subarray-sum/solution.java) |
 | 0525 | [Contiguous Array](https://leetcode.com/problems/contiguous-array/) | Medium | Array, Hash Table, Prefix Sum | [Java](Array/0525-contiguous-array/solution.java) |
 | 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | Array, Hash Table, String, Counting | [Java](Array/2053-kth-distinct-string-in-an-array/solution.java) |
 <!-- problems:end -->
