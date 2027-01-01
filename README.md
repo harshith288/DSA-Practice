@@ -3,7 +3,7 @@
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 1 | 4 | 0 | 5 |
+| 2 | 4 | 0 | 6 |
 <!-- stats:end -->
 
 ## Problems
@@ -11,6 +11,7 @@
 <!-- problems:start -->
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
+| 0278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | Binary Search, Interactive | [Java](Binary-Search/0278-first-bad-version/solution.java) |
 | 0523 | [Continuous Subarray Sum](https://leetcode.com/problems/continuous-subarray-sum/) | Medium | Array, Hash Table, Math, Prefix Sum, Pigeonhole Principle | [Java](Array/0523-continuous-subarray-sum/solution.java) |
 | 0525 | [Contiguous Array](https://leetcode.com/problems/contiguous-array/) | Medium | Array, Hash Table, Prefix Sum | [Java](Array/0525-contiguous-array/solution.java) |
 | 0930 | [Binary Subarrays With Sum](https://leetcode.com/problems/binary-subarrays-with-sum/) | Medium | Array, Hash Table, Sliding Window, Prefix Sum | [Java](Array/0930-binary-subarrays-with-sum/solution.java) |
